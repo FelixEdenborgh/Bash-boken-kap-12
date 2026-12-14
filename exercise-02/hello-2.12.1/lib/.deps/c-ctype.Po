@@ -1,0 +1,6 @@
+lib/c-ctype.o: lib/c-ctype.c /usr/include/stdc-predef.h config.h \
+ lib/c-ctype.h lib/stdbool.h
+/usr/include/stdc-predef.h:
+config.h:
+lib/c-ctype.h:
+lib/stdbool.h:
